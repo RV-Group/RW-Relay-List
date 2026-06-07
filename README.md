@@ -3,8 +3,8 @@
 | Location | Name | Direct Join IP |
 |----------|------|----|
 | <img src="flags/russia.png" align="center" width=20> Russia | RELAY-RU | vulkanhq.ru |
-| <img src="flags/sweden.png" align="center" width=20> Sweden | RELAY-SE | se.redgraun.ru \ relay.redgraun.ru \ r.redgraun.ru |
-| <img src="flags/germany.png" align="center" width=20> Germany | RELAY-DE | de.redgraun.ru |
+| <img src="flags/sweden.png" align="center" width=20> Sweden | RELAY-SE | - |
+| <img src="flags/germany.png" align="center" width=20> Germany | RELAY-DE | de.redgraun.ru \ relay.redgraun.ru \ r.redgraun.ru |
 
 
 ### Instructions
