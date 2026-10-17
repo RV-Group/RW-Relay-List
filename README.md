@@ -4,6 +4,7 @@
 |----------|------|----|
 | <img src="flags/russia.png" align="center" width=20> Russia | RELAY-RU | vulkanhq.ru |
 | <img src="flags/germany.png" align="center" width=20> Germany | RELAY-DE | de.redgraun.ru |
+| <img src="flags/poland.png" align="center" width=20> Poland | RELAY-PL | pl.redgraun.ru |
 | <img src="flags/sweden.png" align="center" width=20> Sweden | N\A | - |
 
 
